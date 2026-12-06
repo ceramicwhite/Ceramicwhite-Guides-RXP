@@ -33,6 +33,10 @@ addon. They show up in RestedXP under the group **ceramicwhite's Guides**.
   (open your bank after logging in). RestedXP cannot remember the bank between sessions, unlike a saved list. Every
   collect line has a tick box: tick it if you own the item and the guide does not see it. Items must be in your bags to
   turn a quest in.
+- With [Auctionator](https://www.curseforge.com/wow/addons/auctionator) installed, the Tier 0.5 guides show Auctionator's
+  price next to each Tier 0 piece and material, and a total for each shopping list, for example `Mooncloth x3 (tailors): AH 3g 30s each`. It
+  uses the price of your last auction house scan and says how old it is once it is two days or more. Without Auctionator
+  nothing changes. The price is written when RestedXP draws the line (`Prices.lua`), so it follows your latest scan.
 - The guides were checked offline against Forever's quest and NPC data and against RestedXP's own source. They are
   not all confirmed step by step in the game client. If a step is wrong, open an issue with the guide name and step.
 

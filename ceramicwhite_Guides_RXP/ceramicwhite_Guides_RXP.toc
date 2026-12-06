@@ -4,7 +4,9 @@
 ## Author: ceramicwhite
 ## Version: 1
 ## Dependencies: RXPGuides
+## OptionalDeps: Auctionator
 
+Prices.lua
 HornOfVehan.lua
 HyjalPostalSatchel.lua
 RingOfProtection.lua

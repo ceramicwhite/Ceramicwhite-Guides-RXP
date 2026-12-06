@@ -24,6 +24,8 @@ for f in "$ADDON"/*.lua; do
   echo "ok  $name"
 done
 
+"$LUA" tests/prices.lua || fail "tests/prices.lua failed (the Auctionator price hook)"
+
 rm -rf dist && mkdir dist
 zip -r -X -q "dist/$ADDON.zip" "$ADDON" -x '*.DS_Store'
 if unzip -Z1 "dist/$ADDON.zip" | grep -qv "^$ADDON/"; then fail "the zip has files outside $ADDON/"; fi

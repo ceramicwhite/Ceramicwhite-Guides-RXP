@@ -28,6 +28,9 @@
 -- Part 4 has branches: Bodley hands out one component quest per class and each branch is gated by ".isOnQuest", so you only
 -- see the ones you got. ".turnin" with a negative id hands in a quest only if you have it.
 -- ".macro" puts a clickable /way button in RestedXP's item bar for the spots named in the notes.
+-- Auctionator prices: item lines carry an invisible marker, |Hcwp:ITEMID:QUANTITY|h|h (one item) or |Hcwt:ID*QUANTITY,...|h|h
+-- (a total). Prices.lua turns it into the price when RestedXP draws the line, if Auctionator is installed, and into
+-- nothing if it is not. The items with a marker are the ones the step also counts with ".collect".
 -- Inside the guide text, never write two dashes or two "<" in a row: RestedXP reads them as a comment and a filter.
 if not RXPGuides or not RXPGuides.RegisterGuide then return end
 
@@ -59,15 +62,24 @@ step
     .xp 58 >>Reach level |cRXP_WARN_58|r
     *The class quests of this chain need level 58
 step
-    >>Obtain the |cRXP_LOOT_Wildheart Bracers|r: Stratholme trash: banshees, Crimson Inquisitors, ghouls << Druid
-    >>Obtain the |cRXP_LOOT_Beaststalker's Bindings|r: Stratholme ghouls and Crimson Defenders; Rage Talon Dragonspawn in Blackrock Spire << Hunter
-    >>Obtain the |cRXP_LOOT_Magister's Bindings|r: Blackrock Spire casters (Rage Talon Fire Tongue, Firebrand, Bloodaxe) and Zigris << Mage
-    >>Obtain the |cRXP_LOOT_Lightforge Bracers|r: Scholomance (Lord Alexei Barov, Risen Protectors) and Stratholme gargoyles << Paladin
-    >>Obtain the |cRXP_LOOT_Devout Bracers|r: Stratholme: Crimson Priests, Initiates and Conjurors, Thuzadin casters << Priest
-    >>Obtain the |cRXP_LOOT_Shadowcraft Bracers|r: Scholomance (Occultists, Instructor Malicia, Dark Shades), Stratholme Plague Ghouls << Rogue
-    >>Obtain the |cRXP_LOOT_Bindings of Elements|r: Stratholme: Crypt Beasts, Crypt Crawlers, Crimson Monks, Splintered Skeletons << Shaman
-    >>Obtain the |cRXP_LOOT_Dreadmist Bracers|r: Blackrock Spire casters (Blackhand Dreadweavers, Smolderthorn Seers, Firebrand) << Warlock
-    >>Obtain the |cRXP_LOOT_Bracers of Valor|r: Blackrock Spire fighters (Blackhand Iron Guard, Firebrand, Smolderthorn) and Zigris << Warrior
+    >>Obtain the |cRXP_LOOT_Wildheart Bracers|r|Hcwp:16714:1|h|h << Druid
+    >>Obtain the |cRXP_LOOT_Beaststalker's Bindings|r|Hcwp:16681:1|h|h << Hunter
+    >>Obtain the |cRXP_LOOT_Magister's Bindings|r|Hcwp:16683:1|h|h << Mage
+    >>Obtain the |cRXP_LOOT_Lightforge Bracers|r|Hcwp:16722:1|h|h << Paladin
+    >>Obtain the |cRXP_LOOT_Devout Bracers|r|Hcwp:16697:1|h|h << Priest
+    >>Obtain the |cRXP_LOOT_Shadowcraft Bracers|r|Hcwp:16710:1|h|h << Rogue
+    >>Obtain the |cRXP_LOOT_Bindings of Elements|r|Hcwp:16671:1|h|h << Shaman
+    >>Obtain the |cRXP_LOOT_Dreadmist Bracers|r|Hcwp:16703:1|h|h << Warlock
+    >>Obtain the |cRXP_LOOT_Bracers of Valor|r|Hcwp:16735:1|h|h << Warrior
+    *Drops: Stratholme trash: banshees, Crimson Inquisitors, ghouls << Druid
+    *Drops: Stratholme ghouls and Crimson Defenders; Rage Talon Dragonspawn in Blackrock Spire << Hunter
+    *Drops: Blackrock Spire casters (Rage Talon Fire Tongue, Firebrand, Bloodaxe) and Zigris << Mage
+    *Drops: Scholomance (Lord Alexei Barov, Risen Protectors) and Stratholme gargoyles << Paladin
+    *Drops: Stratholme: Crimson Priests, Initiates and Conjurors, Thuzadin casters << Priest
+    *Drops: Scholomance (Occultists, Instructor Malicia, Dark Shades), Stratholme Plague Ghouls << Rogue
+    *Drops: Stratholme: Crypt Beasts, Crypt Crawlers, Crimson Monks, Splintered Skeletons << Shaman
+    *Drops: Blackrock Spire casters (Blackhand Dreadweavers, Smolderthorn Seers, Firebrand) << Warlock
+    *Drops: Blackrock Spire fighters (Blackhand Iron Guard, Firebrand, Smolderthorn) and Zigris << Warrior
     >>|cRXP_WARN_You can also buy it on the Auction House. Own it already? Tick the box below, or open your bank first|r
     .collect 16714,1,84155,2,8 << Horde Druid
     .collect 16681,1,84156,2,8 << Horde Hunter
@@ -270,15 +282,24 @@ step
     .isQuestAvailable 84153 << Alliance Warlock
     .isQuestAvailable 84154 << Alliance Warrior
 step
-    >>Obtain the |cRXP_LOOT_Wildheart Belt|r: Scholomance (Handlers, Spectral Teachers, The Ravenian), Blackrock Spire and Stratholme trash << Druid
-    >>Obtain the |cRXP_LOOT_Beaststalker's Belt|r: Blackrock Spire: Smolderthorn Headhunters, Rage Talon Dragon Guards, Firebrand, Bloodaxe << Hunter
-    >>Obtain the |cRXP_LOOT_Magister's Belt|r: Stratholme and Scholomance casters (Crimson Battle Mages, Thuzadin), Smolderthorn Mystics << Mage
-    >>Obtain the |cRXP_LOOT_Lightforge Belt|r: Stratholme: Rockwing Gargoyles, Crimson Gallants, Guardsmen and Elites << Paladin
-    >>Obtain the |cRXP_LOOT_Devout Belt|r: Blackrock Spire: Blackhand Summoners, Smolderthorn Shadow Priests, Firebrand Dreadweavers << Priest
-    >>Obtain the |cRXP_LOOT_Shadowcraft Belt|r: Blackrock Spire: Blackhand Assassins, Smolderthorn Shadow Hunters, Firebrand, Bloodaxe << Rogue
-    >>Obtain the |cRXP_LOOT_Cord of Elements|r: Blackrock Spire: Smolderthorn Witch Doctors, Rage Talon Flamescales, Firebrand, Bloodaxe << Shaman
-    >>Obtain the |cRXP_LOOT_Dreadmist Belt|r: Stratholme and Scholomance casters (Thuzadin, Crimson Conjurors, Scholomance Necromancers) << Warlock
-    >>Obtain the |cRXP_LOOT_Belt of Valor|r: Stratholme (Patchwork Horrors, Venom Belchers, Bile Spewers), Smolderthorn Berserkers << Warrior
+    >>Obtain the |cRXP_LOOT_Wildheart Belt|r|Hcwp:16716:1|h|h << Druid
+    >>Obtain the |cRXP_LOOT_Beaststalker's Belt|r|Hcwp:16680:1|h|h << Hunter
+    >>Obtain the |cRXP_LOOT_Magister's Belt|r|Hcwp:16685:1|h|h << Mage
+    >>Obtain the |cRXP_LOOT_Lightforge Belt|r|Hcwp:16723:1|h|h << Paladin
+    >>Obtain the |cRXP_LOOT_Devout Belt|r|Hcwp:16696:1|h|h << Priest
+    >>Obtain the |cRXP_LOOT_Shadowcraft Belt|r|Hcwp:16713:1|h|h << Rogue
+    >>Obtain the |cRXP_LOOT_Cord of Elements|r|Hcwp:16673:1|h|h << Shaman
+    >>Obtain the |cRXP_LOOT_Dreadmist Belt|r|Hcwp:16702:1|h|h << Warlock
+    >>Obtain the |cRXP_LOOT_Belt of Valor|r|Hcwp:16736:1|h|h << Warrior
+    *Drops: Scholomance (Handlers, Spectral Teachers, The Ravenian), Blackrock Spire and Stratholme trash << Druid
+    *Drops: Blackrock Spire: Smolderthorn Headhunters, Rage Talon Dragon Guards, Firebrand, Bloodaxe << Hunter
+    *Drops: Stratholme and Scholomance casters (Crimson Battle Mages, Thuzadin), Smolderthorn Mystics << Mage
+    *Drops: Stratholme: Rockwing Gargoyles, Crimson Gallants, Guardsmen and Elites << Paladin
+    *Drops: Blackrock Spire: Blackhand Summoners, Smolderthorn Shadow Priests, Firebrand Dreadweavers << Priest
+    *Drops: Blackrock Spire: Blackhand Assassins, Smolderthorn Shadow Hunters, Firebrand, Bloodaxe << Rogue
+    *Drops: Blackrock Spire: Smolderthorn Witch Doctors, Rage Talon Flamescales, Firebrand, Bloodaxe << Shaman
+    *Drops: Stratholme and Scholomance casters (Thuzadin, Crimson Conjurors, Scholomance Necromancers) << Warlock
+    *Drops: Stratholme (Patchwork Horrors, Venom Belchers, Bile Spewers), Smolderthorn Berserkers << Warrior
     >>|cRXP_WARN_You can also buy it on the Auction House. Own it already? Tick the box below, or open your bank first|r
     .collect 16716,1,84171,1,8 << Horde Druid
     .collect 16680,1,84172,1,8 << Horde Hunter
@@ -299,15 +320,24 @@ step
     .collect 16702,1,84169,1,8 << Alliance Warlock
     .collect 16736,1,84170,1,8 << Alliance Warrior
 step
-    >>Obtain the |cRXP_LOOT_Wildheart Gloves|r: The Unforgiven in Stratholme; also Blackrock Spire trash (Smolderthorn, Scarshield, Firebrand) << Druid
-    >>Obtain the |cRXP_LOOT_Beaststalker's Gloves|r: War Master Voone in Lower Blackrock Spire << Hunter
-    >>Obtain the |cRXP_LOOT_Magister's Gloves|r: Doctor Theolen Krastinov or Scholomance Adepts in Scholomance << Mage
-    >>Obtain the |cRXP_LOOT_Lightforge Gauntlets|r: Timmy the Cruel in Stratholme << Paladin
-    >>Obtain the |cRXP_LOOT_Devout Gloves|r: Archivist Galford in Stratholme << Priest
-    >>Obtain the |cRXP_LOOT_Shadowcraft Gloves|r: Shadow Hunter Vosh'gajin in Lower Blackrock Spire << Rogue
-    >>Obtain the |cRXP_LOOT_Gauntlets of Elements|r: Pyroguard Emberseer in Upper Blackrock Spire << Shaman
-    >>Obtain the |cRXP_LOOT_Dreadmist Wraps|r: Lorekeeper Polkelt or Scholomance Necromancers in Scholomance << Warlock
-    >>Obtain the |cRXP_LOOT_Gauntlets of Valor|r: Ramstein the Gorger in Stratholme << Warrior
+    >>Obtain the |cRXP_LOOT_Wildheart Gloves|r|Hcwp:16717:1|h|h << Druid
+    >>Obtain the |cRXP_LOOT_Beaststalker's Gloves|r|Hcwp:16676:1|h|h << Hunter
+    >>Obtain the |cRXP_LOOT_Magister's Gloves|r|Hcwp:16684:1|h|h << Mage
+    >>Obtain the |cRXP_LOOT_Lightforge Gauntlets|r|Hcwp:16724:1|h|h << Paladin
+    >>Obtain the |cRXP_LOOT_Devout Gloves|r|Hcwp:16692:1|h|h << Priest
+    >>Obtain the |cRXP_LOOT_Shadowcraft Gloves|r|Hcwp:16712:1|h|h << Rogue
+    >>Obtain the |cRXP_LOOT_Gauntlets of Elements|r|Hcwp:16672:1|h|h << Shaman
+    >>Obtain the |cRXP_LOOT_Dreadmist Wraps|r|Hcwp:16705:1|h|h << Warlock
+    >>Obtain the |cRXP_LOOT_Gauntlets of Valor|r|Hcwp:16737:1|h|h << Warrior
+    *Drops: The Unforgiven in Stratholme; also Blackrock Spire trash (Smolderthorn, Scarshield, Firebrand) << Druid
+    *Drops: War Master Voone in Lower Blackrock Spire << Hunter
+    *Drops: Doctor Theolen Krastinov or Scholomance Adepts in Scholomance << Mage
+    *Drops: Timmy the Cruel in Stratholme << Paladin
+    *Drops: Archivist Galford in Stratholme << Priest
+    *Drops: Shadow Hunter Vosh'gajin in Lower Blackrock Spire << Rogue
+    *Drops: Pyroguard Emberseer in Upper Blackrock Spire << Shaman
+    *Drops: Lorekeeper Polkelt or Scholomance Necromancers in Scholomance << Warlock
+    *Drops: Ramstein the Gorger in Stratholme << Warrior
     >>|cRXP_WARN_You can also buy it on the Auction House. Own it already? Tick the box below, or open your bank first|r
     .collect 16717,1,84171,2,8 << Horde Druid
     .collect 16676,1,84172,2,8 << Horde Hunter
@@ -329,9 +359,10 @@ step
     .collect 16737,1,84170,2,8 << Alliance Warrior
 step
     >>|cRXP_WARN_Collect these for The Ectoplasmic Distiller. Buy them on the Auction House if you can:|r
-    >>|T133001:0|t[|cRXP_LOOT_Delicate Arcanite Converter|r] |cRXP_WARN_(engineers make it)|r
-    >>|T132864:0|t[|cRXP_LOOT_Greater Eternal Essence|r] x4 |cRXP_WARN_(enchanters)|r
-    >>|T134848:0|t[|cRXP_LOOT_Stonescale Oil|r] x10 |cRXP_WARN_(alchemists)|r
+    >>|T133001:0|t[|cRXP_LOOT_Delicate Arcanite Converter|r] |cRXP_WARN_(engineers make it)|r|Hcwp:16006:1|h|h
+    >>|T132864:0|t[|cRXP_LOOT_Greater Eternal Essence|r] x4 |cRXP_WARN_(enchanters)|r|Hcwp:16203:4|h|h
+    >>|T134848:0|t[|cRXP_LOOT_Stonescale Oil|r] x10 |cRXP_WARN_(alchemists)|r|Hcwp:13423:10|h|h
+    >>|Hcwt:16006*1,16203*4,13423*10|h|h
     .collect 16006,1,8921,1,8 --Delicate Arcanite Converter (x1)
     .collect 16203,4,8921,1,8 --Greater Eternal Essence (x4)
     .collect 13423,10,8921,1,8 --Stonescale Oil (x10)
@@ -656,15 +687,24 @@ step
     .isQuestAvailable 84169 << Alliance Warlock
     .isQuestAvailable 84170 << Alliance Warrior
 step
-    >>Obtain the |cRXP_LOOT_Wildheart Boots|r: Mother Smolderweb in Lower Blackrock Spire << Druid
-    >>Obtain the |cRXP_LOOT_Beaststalker's Boots|r: Nerub'enkan in Stratholme << Hunter
-    >>Obtain the |cRXP_LOOT_Magister's Boots|r: Hearthsinger Forresten or Postmaster Malown in Stratholme << Mage
-    >>Obtain the |cRXP_LOOT_Lightforge Boots|r: Balnazzar in Stratholme << Paladin
-    >>Obtain the |cRXP_LOOT_Devout Sandals|r: Maleki the Pallid in Stratholme << Priest
-    >>Obtain the |cRXP_LOOT_Shadowcraft Boots|r: Rattlegore in Scholomance << Rogue
-    >>Obtain the |cRXP_LOOT_Boots of Elements|r: Highlord Omokk or Urok Doomhowl in Lower Blackrock Spire << Shaman
-    >>Obtain the |cRXP_LOOT_Dreadmist Sandals|r: Baroness Anastari in Stratholme << Warlock
-    >>Obtain the |cRXP_LOOT_Boots of Valor|r: Kirtonos the Herald in Scholomance << Warrior
+    >>Obtain the |cRXP_LOOT_Wildheart Boots|r|Hcwp:16715:1|h|h << Druid
+    >>Obtain the |cRXP_LOOT_Beaststalker's Boots|r|Hcwp:16675:1|h|h << Hunter
+    >>Obtain the |cRXP_LOOT_Magister's Boots|r|Hcwp:16682:1|h|h << Mage
+    >>Obtain the |cRXP_LOOT_Lightforge Boots|r|Hcwp:16725:1|h|h << Paladin
+    >>Obtain the |cRXP_LOOT_Devout Sandals|r|Hcwp:16691:1|h|h << Priest
+    >>Obtain the |cRXP_LOOT_Shadowcraft Boots|r|Hcwp:16711:1|h|h << Rogue
+    >>Obtain the |cRXP_LOOT_Boots of Elements|r|Hcwp:16670:1|h|h << Shaman
+    >>Obtain the |cRXP_LOOT_Dreadmist Sandals|r|Hcwp:16704:1|h|h << Warlock
+    >>Obtain the |cRXP_LOOT_Boots of Valor|r|Hcwp:16734:1|h|h << Warrior
+    *Drops: Mother Smolderweb in Lower Blackrock Spire << Druid
+    *Drops: Nerub'enkan in Stratholme << Hunter
+    *Drops: Hearthsinger Forresten or Postmaster Malown in Stratholme << Mage
+    *Drops: Balnazzar in Stratholme << Paladin
+    *Drops: Maleki the Pallid in Stratholme << Priest
+    *Drops: Rattlegore in Scholomance << Rogue
+    *Drops: Highlord Omokk or Urok Doomhowl in Lower Blackrock Spire << Shaman
+    *Drops: Baroness Anastari in Stratholme << Warlock
+    *Drops: Kirtonos the Herald in Scholomance << Warrior
     >>|cRXP_WARN_You can also buy it on the Auction House. Own it already? Tick the box below, or open your bank first|r
     .collect 16715,1,84187,1,8 << Horde Druid
     .collect 16675,1,84188,1,8 << Horde Hunter
@@ -685,15 +725,24 @@ step
     .collect 16704,1,84185,1,8 << Alliance Warlock
     .collect 16734,1,84186,1,8 << Alliance Warrior
 step
-    >>Obtain the |cRXP_LOOT_Wildheart Kilt|r: Baron Rivendare in Stratholme (undead side) << Druid
-    >>Obtain the |cRXP_LOOT_Beaststalker's Pants|r: Baron Rivendare in Stratholme (undead side) << Hunter
-    >>Obtain the |cRXP_LOOT_Magister's Leggings|r: Baron Rivendare in Stratholme (undead side) << Mage
-    >>Obtain the |cRXP_LOOT_Lightforge Legplates|r: Baron Rivendare in Stratholme (undead side) << Paladin
-    >>Obtain the |cRXP_LOOT_Devout Skirt|r: Baron Rivendare in Stratholme (undead side) << Priest
-    >>Obtain the |cRXP_LOOT_Shadowcraft Pants|r: Baron Rivendare in Stratholme (undead side) << Rogue
-    >>Obtain the |cRXP_LOOT_Kilt of Elements|r: Baron Rivendare in Stratholme (undead side) << Shaman
-    >>Obtain the |cRXP_LOOT_Dreadmist Leggings|r: Baron Rivendare in Stratholme (undead side) << Warlock
-    >>Obtain the |cRXP_LOOT_Legplates of Valor|r: Baron Rivendare in Stratholme (undead side) << Warrior
+    >>Obtain the |cRXP_LOOT_Wildheart Kilt|r|Hcwp:16719:1|h|h << Druid
+    >>Obtain the |cRXP_LOOT_Beaststalker's Pants|r|Hcwp:16678:1|h|h << Hunter
+    >>Obtain the |cRXP_LOOT_Magister's Leggings|r|Hcwp:16687:1|h|h << Mage
+    >>Obtain the |cRXP_LOOT_Lightforge Legplates|r|Hcwp:16728:1|h|h << Paladin
+    >>Obtain the |cRXP_LOOT_Devout Skirt|r|Hcwp:16694:1|h|h << Priest
+    >>Obtain the |cRXP_LOOT_Shadowcraft Pants|r|Hcwp:16709:1|h|h << Rogue
+    >>Obtain the |cRXP_LOOT_Kilt of Elements|r|Hcwp:16668:1|h|h << Shaman
+    >>Obtain the |cRXP_LOOT_Dreadmist Leggings|r|Hcwp:16699:1|h|h << Warlock
+    >>Obtain the |cRXP_LOOT_Legplates of Valor|r|Hcwp:16732:1|h|h << Warrior
+    *Drops: Baron Rivendare in Stratholme (undead side) << Druid
+    *Drops: Baron Rivendare in Stratholme (undead side) << Hunter
+    *Drops: Baron Rivendare in Stratholme (undead side) << Mage
+    *Drops: Baron Rivendare in Stratholme (undead side) << Paladin
+    *Drops: Baron Rivendare in Stratholme (undead side) << Priest
+    *Drops: Baron Rivendare in Stratholme (undead side) << Rogue
+    *Drops: Baron Rivendare in Stratholme (undead side) << Shaman
+    *Drops: Baron Rivendare in Stratholme (undead side) << Warlock
+    *Drops: Baron Rivendare in Stratholme (undead side) << Warrior
     >>|cRXP_WARN_You can also buy it on the Auction House. Own it already? Tick the box below, or open your bank first|r
     .collect 16719,1,84187,2,8 << Horde Druid
     .collect 16678,1,84188,2,8 << Horde Hunter
@@ -714,15 +763,24 @@ step
     .collect 16699,1,84185,2,8 << Alliance Warlock
     .collect 16732,1,84186,2,8 << Alliance Warrior
 step
-    >>Obtain the |cRXP_LOOT_Wildheart Spaulders|r: Gizrul the Slavener in Lower Blackrock Spire << Druid
-    >>Obtain the |cRXP_LOOT_Beaststalker's Mantle|r: Overlord Wyrmthalak in Lower Blackrock Spire << Hunter
-    >>Obtain the |cRXP_LOOT_Magister's Mantle|r: Ras Frostwhisper in Scholomance << Mage
-    >>Obtain the |cRXP_LOOT_Lightforge Spaulders|r: The Beast in Upper Blackrock Spire << Paladin
-    >>Obtain the |cRXP_LOOT_Devout Mantle|r: Solakar Flamewreath in Upper Blackrock Spire << Priest
-    >>Obtain the |cRXP_LOOT_Shadowcraft Spaulders|r: Cannon Master Willey in Stratholme << Rogue
-    >>Obtain the |cRXP_LOOT_Pauldrons of Elements|r: Gyth in Upper Blackrock Spire << Shaman
-    >>Obtain the |cRXP_LOOT_Dreadmist Mantle|r: Jandice Barov in Scholomance << Warlock
-    >>Obtain the |cRXP_LOOT_Spaulders of Valor|r: Warchief Rend Blackhand in Upper Blackrock Spire << Warrior
+    >>Obtain the |cRXP_LOOT_Wildheart Spaulders|r|Hcwp:16718:1|h|h << Druid
+    >>Obtain the |cRXP_LOOT_Beaststalker's Mantle|r|Hcwp:16679:1|h|h << Hunter
+    >>Obtain the |cRXP_LOOT_Magister's Mantle|r|Hcwp:16689:1|h|h << Mage
+    >>Obtain the |cRXP_LOOT_Lightforge Spaulders|r|Hcwp:16729:1|h|h << Paladin
+    >>Obtain the |cRXP_LOOT_Devout Mantle|r|Hcwp:16695:1|h|h << Priest
+    >>Obtain the |cRXP_LOOT_Shadowcraft Spaulders|r|Hcwp:16708:1|h|h << Rogue
+    >>Obtain the |cRXP_LOOT_Pauldrons of Elements|r|Hcwp:16669:1|h|h << Shaman
+    >>Obtain the |cRXP_LOOT_Dreadmist Mantle|r|Hcwp:16701:1|h|h << Warlock
+    >>Obtain the |cRXP_LOOT_Spaulders of Valor|r|Hcwp:16733:1|h|h << Warrior
+    *Drops: Gizrul the Slavener in Lower Blackrock Spire << Druid
+    *Drops: Overlord Wyrmthalak in Lower Blackrock Spire << Hunter
+    *Drops: Ras Frostwhisper in Scholomance << Mage
+    *Drops: The Beast in Upper Blackrock Spire << Paladin
+    *Drops: Solakar Flamewreath in Upper Blackrock Spire << Priest
+    *Drops: Cannon Master Willey in Stratholme << Rogue
+    *Drops: Gyth in Upper Blackrock Spire << Shaman
+    *Drops: Jandice Barov in Scholomance << Warlock
+    *Drops: Warchief Rend Blackhand in Upper Blackrock Spire << Warrior
     >>|cRXP_WARN_You can also buy it on the Auction House. Own it already? Tick the box below, or open your bank first|r
     .collect 16718,1,84187,4,8 << Horde Druid
     .collect 16679,1,84188,4,8 << Horde Hunter
@@ -744,9 +802,15 @@ step
     .collect 16733,1,84186,4,8 << Alliance Warrior
 step
     >>|cRXP_WARN_Collect these for Anthion. Buy them on the Auction House if you can:|r
-    >>|T133233:0|t[|cRXP_LOOT_Dark Iron Bar|r] x3 |cRXP_WARN_(miners)|r, |T132895:0|t[|cRXP_LOOT_Mooncloth|r] x3 |cRXP_WARN_(tailors)|r
-    >>|T134418:0|t[|cRXP_LOOT_Enchanted Leather|r] x20 |cRXP_WARN_(enchanters)|r, |T134355:0|t[|cRXP_LOOT_Cured Rugged Hide|r] x4 |cRXP_WARN_(leatherworkers)|r
-    >>|cRXP_WARN_And for Falrin later:|r |T136192:0|t[|cRXP_LOOT_Dark Rune|r] x4 |cRXP_WARN_(Scholomance)|r, |T132873:0|t[|cRXP_LOOT_Large Brilliant Shard|r] x8 |cRXP_WARN_(enchanters)|r
+    >>|T133233:0|t[|cRXP_LOOT_Dark Iron Bar|r] x3 |cRXP_WARN_(miners)|r|Hcwp:11371:3|h|h
+    >>|T132895:0|t[|cRXP_LOOT_Mooncloth|r] x3 |cRXP_WARN_(tailors)|r|Hcwp:14342:3|h|h
+    >>|T134418:0|t[|cRXP_LOOT_Enchanted Leather|r] x20 |cRXP_WARN_(enchanters)|r|Hcwp:12810:20|h|h
+    >>|T134355:0|t[|cRXP_LOOT_Cured Rugged Hide|r] x4 |cRXP_WARN_(leatherworkers)|r|Hcwp:15407:4|h|h
+    >>|Hcwt:11371*3,14342*3,12810*20,15407*4|h|h
+    >>|cRXP_WARN_And for Falrin later:|r
+    >>|T136192:0|t[|cRXP_LOOT_Dark Rune|r] x4 |cRXP_WARN_(Scholomance)|r|Hcwp:20520:4|h|h
+    >>|T132873:0|t[|cRXP_LOOT_Large Brilliant Shard|r] x8 |cRXP_WARN_(enchanters)|r|Hcwp:14344:8|h|h
+    >>|Hcwt:20520*4,14344*8|h|h
     .collect 11371,3,8947,1,8 --Dark Iron Bar (x3)
     .collect 12810,20,8947,1,8 --Enchanted Leather (x20)
     .collect 14342,3,8947,1,8 --Mooncloth (x3)
@@ -806,8 +870,11 @@ step
     .target Anthion Harmon::16016
 step
     >>|cRXP_WARN_Collect these for Anthion. Buy them on the Auction House if you can:|r
-    >>|T133233:0|t[|cRXP_LOOT_Dark Iron Bar|r] x3 |cRXP_WARN_(miners)|r, |T132895:0|t[|cRXP_LOOT_Mooncloth|r] x3 |cRXP_WARN_(tailors)|r
-    >>|T134418:0|t[|cRXP_LOOT_Enchanted Leather|r] x20 |cRXP_WARN_(enchanters)|r, |T134355:0|t[|cRXP_LOOT_Cured Rugged Hide|r] x4 |cRXP_WARN_(leatherworkers)|r
+    >>|T133233:0|t[|cRXP_LOOT_Dark Iron Bar|r] x3 |cRXP_WARN_(miners)|r|Hcwp:11371:3|h|h
+    >>|T132895:0|t[|cRXP_LOOT_Mooncloth|r] x3 |cRXP_WARN_(tailors)|r|Hcwp:14342:3|h|h
+    >>|T134418:0|t[|cRXP_LOOT_Enchanted Leather|r] x20 |cRXP_WARN_(enchanters)|r|Hcwp:12810:20|h|h
+    >>|T134355:0|t[|cRXP_LOOT_Cured Rugged Hide|r] x4 |cRXP_WARN_(leatherworkers)|r|Hcwp:15407:4|h|h
+    >>|Hcwt:11371*3,14342*3,12810*20,15407*4|h|h
     .collect 11371,3,8947,1,8 --Dark Iron Bar (x3)
     .collect 12810,20,8947,1,8 --Enchanted Leather (x20)
     .collect 14342,3,8947,1,8 --Mooncloth (x3)
@@ -887,7 +954,7 @@ step
     .mob Eldreth Seether
     .mob Eldreth Wraith
 step
-    >>|cRXP_WARN_Bring|r |T136192:0|t[Dark Runes] x4 |cRXP_WARN_and|r |T132873:0|t[Large Brilliant Shards] x8 |cRXP_WARN_to Falrin|r
+    >>|cRXP_WARN_Bring|r |T136192:0|t[Dark Runes] x4|Hcwp:20520:4|h|h |cRXP_WARN_and|r |T132873:0|t[Large Brilliant Shards] x8|Hcwp:14344:8|h|h |cRXP_WARN_to Falrin|r
     .collect 14344,8,8950,1,8 --Large Brilliant Shard (x8)
     .collect 20520,4,8950,1,8 --Dark Rune (x4)
 step
@@ -1040,15 +1107,24 @@ step
     .isQuestAvailable 84185 << Alliance Warlock
     .isQuestAvailable 84186 << Alliance Warrior
 step
-    >>Obtain the |cRXP_LOOT_Wildheart Cowl|r: Darkmaster Gandling in Scholomance << Druid
-    >>Obtain the |cRXP_LOOT_Beaststalker's Cap|r: Darkmaster Gandling in Scholomance << Hunter
-    >>Obtain the |cRXP_LOOT_Magister's Crown|r: Darkmaster Gandling in Scholomance << Mage
-    >>Obtain the |cRXP_LOOT_Lightforge Helm|r: Darkmaster Gandling in Scholomance << Paladin
-    >>Obtain the |cRXP_LOOT_Devout Crown|r: Darkmaster Gandling in Scholomance << Priest
-    >>Obtain the |cRXP_LOOT_Shadowcraft Cap|r: Darkmaster Gandling in Scholomance << Rogue
-    >>Obtain the |cRXP_LOOT_Coif of Elements|r: Darkmaster Gandling in Scholomance << Shaman
-    >>Obtain the |cRXP_LOOT_Dreadmist Mask|r: Darkmaster Gandling in Scholomance << Warlock
-    >>Obtain the |cRXP_LOOT_Helm of Valor|r: Darkmaster Gandling in Scholomance << Warrior
+    >>Obtain the |cRXP_LOOT_Wildheart Cowl|r|Hcwp:16720:1|h|h << Druid
+    >>Obtain the |cRXP_LOOT_Beaststalker's Cap|r|Hcwp:16677:1|h|h << Hunter
+    >>Obtain the |cRXP_LOOT_Magister's Crown|r|Hcwp:16686:1|h|h << Mage
+    >>Obtain the |cRXP_LOOT_Lightforge Helm|r|Hcwp:16727:1|h|h << Paladin
+    >>Obtain the |cRXP_LOOT_Devout Crown|r|Hcwp:16693:1|h|h << Priest
+    >>Obtain the |cRXP_LOOT_Shadowcraft Cap|r|Hcwp:16707:1|h|h << Rogue
+    >>Obtain the |cRXP_LOOT_Coif of Elements|r|Hcwp:16667:1|h|h << Shaman
+    >>Obtain the |cRXP_LOOT_Dreadmist Mask|r|Hcwp:16698:1|h|h << Warlock
+    >>Obtain the |cRXP_LOOT_Helm of Valor|r|Hcwp:16731:1|h|h << Warrior
+    *Drops: Darkmaster Gandling in Scholomance << Druid
+    *Drops: Darkmaster Gandling in Scholomance << Hunter
+    *Drops: Darkmaster Gandling in Scholomance << Mage
+    *Drops: Darkmaster Gandling in Scholomance << Paladin
+    *Drops: Darkmaster Gandling in Scholomance << Priest
+    *Drops: Darkmaster Gandling in Scholomance << Rogue
+    *Drops: Darkmaster Gandling in Scholomance << Shaman
+    *Drops: Darkmaster Gandling in Scholomance << Warlock
+    *Drops: Darkmaster Gandling in Scholomance << Warrior
     >>|cRXP_WARN_You can also buy it on the Auction House. Own it already? Tick the box below, or open your bank first|r
     .collect 16720,1,84203,1,8 << Horde Druid
     .collect 16677,1,84204,1,8 << Horde Hunter
@@ -1069,15 +1145,24 @@ step
     .collect 16698,1,84201,1,8 << Alliance Warlock
     .collect 16731,1,84202,1,8 << Alliance Warrior
 step
-    >>Obtain the |cRXP_LOOT_Wildheart Vest|r: General Drakkisath in Upper Blackrock Spire << Druid
-    >>Obtain the |cRXP_LOOT_Beaststalker's Tunic|r: General Drakkisath in Upper Blackrock Spire << Hunter
-    >>Obtain the |cRXP_LOOT_Magister's Robes|r: General Drakkisath in Upper Blackrock Spire << Mage
-    >>Obtain the |cRXP_LOOT_Lightforge Breastplate|r: General Drakkisath in Upper Blackrock Spire << Paladin
-    >>Obtain the |cRXP_LOOT_Devout Robe|r: General Drakkisath in Upper Blackrock Spire << Priest
-    >>Obtain the |cRXP_LOOT_Shadowcraft Tunic|r: General Drakkisath in Upper Blackrock Spire << Rogue
-    >>Obtain the |cRXP_LOOT_Vest of Elements|r: General Drakkisath in Upper Blackrock Spire << Shaman
-    >>Obtain the |cRXP_LOOT_Dreadmist Robe|r: General Drakkisath in Upper Blackrock Spire << Warlock
-    >>Obtain the |cRXP_LOOT_Breastplate of Valor|r: General Drakkisath in Upper Blackrock Spire << Warrior
+    >>Obtain the |cRXP_LOOT_Wildheart Vest|r|Hcwp:16706:1|h|h << Druid
+    >>Obtain the |cRXP_LOOT_Beaststalker's Tunic|r|Hcwp:16674:1|h|h << Hunter
+    >>Obtain the |cRXP_LOOT_Magister's Robes|r|Hcwp:16688:1|h|h << Mage
+    >>Obtain the |cRXP_LOOT_Lightforge Breastplate|r|Hcwp:16726:1|h|h << Paladin
+    >>Obtain the |cRXP_LOOT_Devout Robe|r|Hcwp:16690:1|h|h << Priest
+    >>Obtain the |cRXP_LOOT_Shadowcraft Tunic|r|Hcwp:16721:1|h|h << Rogue
+    >>Obtain the |cRXP_LOOT_Vest of Elements|r|Hcwp:16666:1|h|h << Shaman
+    >>Obtain the |cRXP_LOOT_Dreadmist Robe|r|Hcwp:16700:1|h|h << Warlock
+    >>Obtain the |cRXP_LOOT_Breastplate of Valor|r|Hcwp:16730:1|h|h << Warrior
+    *Drops: General Drakkisath in Upper Blackrock Spire << Druid
+    *Drops: General Drakkisath in Upper Blackrock Spire << Hunter
+    *Drops: General Drakkisath in Upper Blackrock Spire << Mage
+    *Drops: General Drakkisath in Upper Blackrock Spire << Paladin
+    *Drops: General Drakkisath in Upper Blackrock Spire << Priest
+    *Drops: General Drakkisath in Upper Blackrock Spire << Rogue
+    *Drops: General Drakkisath in Upper Blackrock Spire << Shaman
+    *Drops: General Drakkisath in Upper Blackrock Spire << Warlock
+    *Drops: General Drakkisath in Upper Blackrock Spire << Warrior
     >>|cRXP_WARN_You can also buy it on the Auction House. Own it already? Tick the box below, or open your bank first|r
     .collect 16706,1,84203,2,8 << Horde Druid
     .collect 16674,1,84204,2,8 << Horde Hunter
@@ -1118,7 +1203,7 @@ step
     .target Mokvar << Horde
     .target Deliana << Alliance
 step
-    >>|cRXP_WARN_Collect a|r |T134821:0|t[|cRXP_LOOT_Flask of Supreme Power|r] |cRXP_WARN_for later. Buy it on the Auction House if you can|r
+    >>|cRXP_WARN_Collect a|r |T134821:0|t[|cRXP_LOOT_Flask of Supreme Power|r] |cRXP_WARN_for later. Buy it on the Auction House if you can|r|Hcwp:13512:1|h|h
     >>|cRXP_WARN_Crafting it needs 30 Dreamfoil, 10 Mountain Silversage, a Black Lotus and a Crystal Vial|r
     .collect 13512,1,8994,1,8 --Flask of Supreme Power (x1)
 step
@@ -1601,11 +1686,11 @@ step
     .subzone 1583 >>Enter |cRXP_WARN_Blackrock Spire|r
     >>|cRXP_WARN_Lower or Upper: both have the orcs|r
 step
-    >>Kill the |cRXP_ENEMY_orcs|r in Blackrock Spire. Loot them for |cRXP_LOOT_Blackrock Bracers|r
+    >>Kill the |cRXP_ENEMY_orcs|r in Blackrock Spire. Loot them for |cRXP_LOOT_Blackrock Bracers|r|Hcwp:22138:40|h|h
     >>|cRXP_WARN_Scarshield, Firebrand, Smolderthorn and Bloodaxe orcs all drop them: they are common|r
     .collect 22138,40,8994,1,8 --Blackrock Bracer (x40)
 step
-    >>|cRXP_WARN_Have your|r |T134821:0|t[|cRXP_LOOT_Flask of Supreme Power|r] |cRXP_WARN_ready|r
+    >>|cRXP_WARN_Have your|r |T134821:0|t[|cRXP_LOOT_Flask of Supreme Power|r] |cRXP_WARN_ready|r|Hcwp:13512:1|h|h
     .collect 13512,1,8994,1,8 --Flask of Supreme Power (x1)
 step
     #completewith next
