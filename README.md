@@ -1,0 +1,34 @@
+# Ceramicwhite-Guides-RXP
+
+Quest-chain guides for [RestedXP Guides](https://www.restedxp.com/) on **WoW Forever** (client 1.60.1), as a companion
+addon. They show up in RestedXP under the group **ceramicwhite's Guides**.
+
+| Guide | Levels | Faction | Route |
+|---|---|---|---|
+| Horn of Ve'han | 57-60 | Both | The Mount Hyjal chain from The Dying God to Work Well Done |
+| Hyjal Postal Satchel | 56-58 | Horde | Mending Communications, Unfrozen Deliveries, Top of the Post: the 18-slot Hyjal Postal Satchel and the Hyjal Postal Clasp |
+| Ring of Protection | 55-60 | Both | The Darrowshire chain from Little Pamela to Hidden Treasures: Ring of Protection, Archlight Talisman, Magebane Scion |
+| Thrall's Resolve | 52-60 | Horde | The Blackrock Depths chain from Disharmony of Flame to The Princess Saved? |
+
+## Install
+
+1. Install RestedXP Guides (the `RXPGuides` addon) for WoW Forever.
+2. Download [`ceramicwhite_Guides_RXP.zip`](https://github.com/ceramicwhite/Ceramicwhite-Guides-RXP/releases/latest/download/ceramicwhite_Guides_RXP.zip)
+   from the [latest release](https://github.com/ceramicwhite/Ceramicwhite-Guides-RXP/releases/latest) and unzip it.
+3. Drag the `ceramicwhite_Guides_RXP` folder (the folder itself, not what is inside it) into
+   `World of Warcraft/_forever_/Interface/AddOns/`, next to `RXPGuides`. Keep its name: the TOC file must match it.
+4. Start the game, or type `/reload` if it is already running. Pick a guide in RestedXP's guide list.
+
+## Notes
+
+- The Hyjal Postal Satchel guide follows your flight paths: if you know the Summit of Eternity or Tainted Foothills
+  paths it skips the Winterspring detour. RestedXP learns your flight paths when you open a flight map, so open one
+  once before you start.
+- The guides were checked offline against Forever's quest and NPC data and against RestedXP's own source. They are
+  not all confirmed step by step in the game client. If a step is wrong, open an issue with the guide name and step.
+
+## For the author
+
+`.github/workflows/build.yml` checks the addon (the TOC lists every `.lua` file, each file loads as Lua 5.1) and zips
+it on every push and pull request. Pushing a tag such as `v1.0.0` also publishes the zip as a release. To run the
+same check by hand: `LUA=luajit bash .github/scripts/package.sh` (the zip lands in `dist/`).

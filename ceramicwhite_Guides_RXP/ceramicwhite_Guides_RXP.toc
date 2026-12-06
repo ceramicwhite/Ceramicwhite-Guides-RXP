@@ -1,0 +1,11 @@
+## Interface: 16001
+## Title: ceramicwhite's Guides (RestedXP)
+## Notes: Guides by ceramicwhite for RestedXP Guides: Horn of Ve'han, Hyjal Postal Satchel, Ring of Protection and Thrall's Resolve.
+## Author: ceramicwhite
+## Version: 1
+## Dependencies: RXPGuides
+
+HornOfVehan.lua
+HyjalPostalSatchel.lua
+RingOfProtection.lua
+ThrallsResolve.lua
