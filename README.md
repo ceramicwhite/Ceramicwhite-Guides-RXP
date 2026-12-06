@@ -29,6 +29,10 @@ addon. They show up in RestedXP under the group **ceramicwhite's Guides**.
   specialization, Executor Asharell in Burning Steppes, no Silithus summons. Pick your class and the guide shows your
   own set (one `#subgroup` per class). The Horde Druid route was checked quest by quest; the class quest ids of the other
   classes follow the same id pattern and are not all confirmed in the game client.
+- Tier 0.5 counts the Tier 0 pieces and materials in your bags and equipped, and in your bank once the game reports it
+  (open your bank after logging in). RestedXP cannot remember the bank between sessions, unlike a saved list. Every
+  collect line has a tick box: tick it if you own the item and the guide does not see it. Items must be in your bags to
+  turn a quest in.
 - The guides were checked offline against Forever's quest and NPC data and against RestedXP's own source. They are
   not all confirmed step by step in the game client. If a step is wrong, open an issue with the guide name and step.
 

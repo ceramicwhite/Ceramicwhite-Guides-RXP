@@ -68,25 +68,25 @@ step
     >>Obtain the |cRXP_LOOT_Bindings of Elements|r: Stratholme: Crypt Beasts, Crypt Crawlers, Crimson Monks, Splintered Skeletons << Shaman
     >>Obtain the |cRXP_LOOT_Dreadmist Bracers|r: Blackrock Spire casters (Blackhand Dreadweavers, Smolderthorn Seers, Firebrand) << Warlock
     >>Obtain the |cRXP_LOOT_Bracers of Valor|r: Blackrock Spire fighters (Blackhand Iron Guard, Firebrand, Smolderthorn) and Zigris << Warrior
-    >>|cRXP_WARN_You can also buy it from the Auction House|r
-    .collect 16714,1,84155,2 << Horde Druid
-    .collect 16681,1,84156,2 << Horde Hunter
-    .collect 16683,1,84157,2 << Horde Mage
-    .collect 16722,1,97411,2 << Horde Paladin
-    .collect 16697,1,84158,2 << Horde Priest
-    .collect 16710,1,84159,2 << Horde Rogue
-    .collect 16671,1,84160,2 << Horde Shaman
-    .collect 16703,1,84161,2 << Horde Warlock
-    .collect 16735,1,84162,2 << Horde Warrior
-    .collect 16714,1,84147,2 << Alliance Druid
-    .collect 16681,1,84148,2 << Alliance Hunter
-    .collect 16683,1,84149,2 << Alliance Mage
-    .collect 16722,1,84150,2 << Alliance Paladin
-    .collect 16697,1,84151,2 << Alliance Priest
-    .collect 16710,1,84152,2 << Alliance Rogue
-    .collect 16671,1,97447,2 << Alliance Shaman
-    .collect 16703,1,84153,2 << Alliance Warlock
-    .collect 16735,1,84154,2 << Alliance Warrior
+    >>|cRXP_WARN_You can also buy it on the Auction House. Own it already? Tick the box below, or open your bank first|r
+    .collect 16714,1,84155,2,8 << Horde Druid
+    .collect 16681,1,84156,2,8 << Horde Hunter
+    .collect 16683,1,84157,2,8 << Horde Mage
+    .collect 16722,1,97411,2,8 << Horde Paladin
+    .collect 16697,1,84158,2,8 << Horde Priest
+    .collect 16710,1,84159,2,8 << Horde Rogue
+    .collect 16671,1,84160,2,8 << Horde Shaman
+    .collect 16703,1,84161,2,8 << Horde Warlock
+    .collect 16735,1,84162,2,8 << Horde Warrior
+    .collect 16714,1,84147,2,8 << Alliance Druid
+    .collect 16681,1,84148,2,8 << Alliance Hunter
+    .collect 16683,1,84149,2,8 << Alliance Mage
+    .collect 16722,1,84150,2,8 << Alliance Paladin
+    .collect 16697,1,84151,2,8 << Alliance Priest
+    .collect 16710,1,84152,2,8 << Alliance Rogue
+    .collect 16671,1,97447,2,8 << Alliance Shaman
+    .collect 16703,1,84153,2,8 << Alliance Warlock
+    .collect 16735,1,84154,2,8 << Alliance Warrior
 step
     #completewith next
     .zone Orgrimmar >>Travel to |cRXP_WARN_Orgrimmar|r << Horde
@@ -186,7 +186,7 @@ step
     .goto Ironforge,43.44,52.17 << Alliance
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Mokvar|r << Horde
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Deliana|r << Alliance
-    >>|cRXP_WARN_You need 20 gold and your Tier 0 bracers to turn this in|r
+    >>|cRXP_WARN_You need 20 gold and your Tier 0 bracers (in your bags, not the bank) to turn this in|r
     .turnin 84155 >>Turn in An Earnest Proposition << Horde Druid
     .turnin 84156 >>Turn in An Earnest Proposition << Horde Hunter
     .turnin 84157 >>Turn in An Earnest Proposition << Horde Mage
@@ -279,25 +279,25 @@ step
     >>Obtain the |cRXP_LOOT_Cord of Elements|r: Blackrock Spire: Smolderthorn Witch Doctors, Rage Talon Flamescales, Firebrand, Bloodaxe << Shaman
     >>Obtain the |cRXP_LOOT_Dreadmist Belt|r: Stratholme and Scholomance casters (Thuzadin, Crimson Conjurors, Scholomance Necromancers) << Warlock
     >>Obtain the |cRXP_LOOT_Belt of Valor|r: Stratholme (Patchwork Horrors, Venom Belchers, Bile Spewers), Smolderthorn Berserkers << Warrior
-    >>|cRXP_WARN_You can also buy it from the Auction House|r
-    .collect 16716,1,84171,1 << Horde Druid
-    .collect 16680,1,84172,1 << Horde Hunter
-    .collect 16685,1,84173,1 << Horde Mage
-    .collect 16723,1,97412,1 << Horde Paladin
-    .collect 16696,1,84174,1 << Horde Priest
-    .collect 16713,1,84175,1 << Horde Rogue
-    .collect 16673,1,84176,1 << Horde Shaman
-    .collect 16702,1,84177,1 << Horde Warlock
-    .collect 16736,1,84178,1 << Horde Warrior
-    .collect 16716,1,84163,1 << Alliance Druid
-    .collect 16680,1,84164,1 << Alliance Hunter
-    .collect 16685,1,84165,1 << Alliance Mage
-    .collect 16723,1,84166,1 << Alliance Paladin
-    .collect 16696,1,84167,1 << Alliance Priest
-    .collect 16713,1,84168,1 << Alliance Rogue
-    .collect 16673,1,97448,1 << Alliance Shaman
-    .collect 16702,1,84169,1 << Alliance Warlock
-    .collect 16736,1,84170,1 << Alliance Warrior
+    >>|cRXP_WARN_You can also buy it on the Auction House. Own it already? Tick the box below, or open your bank first|r
+    .collect 16716,1,84171,1,8 << Horde Druid
+    .collect 16680,1,84172,1,8 << Horde Hunter
+    .collect 16685,1,84173,1,8 << Horde Mage
+    .collect 16723,1,97412,1,8 << Horde Paladin
+    .collect 16696,1,84174,1,8 << Horde Priest
+    .collect 16713,1,84175,1,8 << Horde Rogue
+    .collect 16673,1,84176,1,8 << Horde Shaman
+    .collect 16702,1,84177,1,8 << Horde Warlock
+    .collect 16736,1,84178,1,8 << Horde Warrior
+    .collect 16716,1,84163,1,8 << Alliance Druid
+    .collect 16680,1,84164,1,8 << Alliance Hunter
+    .collect 16685,1,84165,1,8 << Alliance Mage
+    .collect 16723,1,84166,1,8 << Alliance Paladin
+    .collect 16696,1,84167,1,8 << Alliance Priest
+    .collect 16713,1,84168,1,8 << Alliance Rogue
+    .collect 16673,1,97448,1,8 << Alliance Shaman
+    .collect 16702,1,84169,1,8 << Alliance Warlock
+    .collect 16736,1,84170,1,8 << Alliance Warrior
 step
     >>Obtain the |cRXP_LOOT_Wildheart Gloves|r: The Unforgiven in Stratholme; also Blackrock Spire trash (Smolderthorn, Scarshield, Firebrand) << Druid
     >>Obtain the |cRXP_LOOT_Beaststalker's Gloves|r: War Master Voone in Lower Blackrock Spire << Hunter
@@ -308,33 +308,33 @@ step
     >>Obtain the |cRXP_LOOT_Gauntlets of Elements|r: Pyroguard Emberseer in Upper Blackrock Spire << Shaman
     >>Obtain the |cRXP_LOOT_Dreadmist Wraps|r: Lorekeeper Polkelt or Scholomance Necromancers in Scholomance << Warlock
     >>Obtain the |cRXP_LOOT_Gauntlets of Valor|r: Ramstein the Gorger in Stratholme << Warrior
-    >>|cRXP_WARN_You can also buy it from the Auction House|r
-    .collect 16717,1,84171,2 << Horde Druid
-    .collect 16676,1,84172,2 << Horde Hunter
-    .collect 16684,1,84173,2 << Horde Mage
-    .collect 16724,1,97412,2 << Horde Paladin
-    .collect 16692,1,84174,2 << Horde Priest
-    .collect 16712,1,84175,2 << Horde Rogue
-    .collect 16672,1,84176,2 << Horde Shaman
-    .collect 16705,1,84177,2 << Horde Warlock
-    .collect 16737,1,84178,2 << Horde Warrior
-    .collect 16717,1,84163,2 << Alliance Druid
-    .collect 16676,1,84164,2 << Alliance Hunter
-    .collect 16684,1,84165,2 << Alliance Mage
-    .collect 16724,1,84166,2 << Alliance Paladin
-    .collect 16692,1,84167,2 << Alliance Priest
-    .collect 16712,1,84168,2 << Alliance Rogue
-    .collect 16672,1,97448,2 << Alliance Shaman
-    .collect 16705,1,84169,2 << Alliance Warlock
-    .collect 16737,1,84170,2 << Alliance Warrior
+    >>|cRXP_WARN_You can also buy it on the Auction House. Own it already? Tick the box below, or open your bank first|r
+    .collect 16717,1,84171,2,8 << Horde Druid
+    .collect 16676,1,84172,2,8 << Horde Hunter
+    .collect 16684,1,84173,2,8 << Horde Mage
+    .collect 16724,1,97412,2,8 << Horde Paladin
+    .collect 16692,1,84174,2,8 << Horde Priest
+    .collect 16712,1,84175,2,8 << Horde Rogue
+    .collect 16672,1,84176,2,8 << Horde Shaman
+    .collect 16705,1,84177,2,8 << Horde Warlock
+    .collect 16737,1,84178,2,8 << Horde Warrior
+    .collect 16717,1,84163,2,8 << Alliance Druid
+    .collect 16676,1,84164,2,8 << Alliance Hunter
+    .collect 16684,1,84165,2,8 << Alliance Mage
+    .collect 16724,1,84166,2,8 << Alliance Paladin
+    .collect 16692,1,84167,2,8 << Alliance Priest
+    .collect 16712,1,84168,2,8 << Alliance Rogue
+    .collect 16672,1,97448,2,8 << Alliance Shaman
+    .collect 16705,1,84169,2,8 << Alliance Warlock
+    .collect 16737,1,84170,2,8 << Alliance Warrior
 step
     >>|cRXP_WARN_Collect these for The Ectoplasmic Distiller. Buy them on the Auction House if you can:|r
     >>|T133001:0|t[|cRXP_LOOT_Delicate Arcanite Converter|r] |cRXP_WARN_(engineers make it)|r
     >>|T132864:0|t[|cRXP_LOOT_Greater Eternal Essence|r] x4 |cRXP_WARN_(enchanters)|r
     >>|T134848:0|t[|cRXP_LOOT_Stonescale Oil|r] x10 |cRXP_WARN_(alchemists)|r
-    .collect 16006,1,8921,1 --Delicate Arcanite Converter (x1)
-    .collect 16203,4,8921,1 --Greater Eternal Essence (x4)
-    .collect 13423,10,8921,1 --Stonescale Oil (x10)
+    .collect 16006,1,8921,1,8 --Delicate Arcanite Converter (x1)
+    .collect 16203,4,8921,1,8 --Greater Eternal Essence (x4)
+    .collect 13423,10,8921,1,8 --Stonescale Oil (x10)
 step
     #completewith next
     .zone Orgrimmar >>Travel to |cRXP_WARN_Orgrimmar|r << Horde
@@ -390,13 +390,13 @@ step
     .goto Burning Steppes,71.1,26.2,40,0
     >>Loot |cRXP_LOOT_Volcanic Ash|r from the |cRXP_PICK_piles of grey dirt|r on the ground
     >>|cRXP_WARN_They lie beside the lava pools and rivers across the whole zone: follow the arrow from pile to pile|r
-    .collect 22338,25,8921,1 --Volcanic Ash (x25)
+    .collect 22338,25,8921,1,8 --Volcanic Ash (x25)
 step
     >>|cRXP_WARN_Bring 40 gold and the four items to Mux:|r |T133001:0|t[Converter], |T132864:0|t[Essences], |T134848:0|t[Oil], |T135826:0|t[Ash]
-    .collect 16006,1,8921,1 --Delicate Arcanite Converter (x1)
-    .collect 16203,4,8921,1 --Greater Eternal Essence (x4)
-    .collect 13423,10,8921,1 --Stonescale Oil (x10)
-    .collect 22338,25,8921,1 --Volcanic Ash (x25)
+    .collect 16006,1,8921,1,8 --Delicate Arcanite Converter (x1)
+    .collect 16203,4,8921,1,8 --Greater Eternal Essence (x4)
+    .collect 13423,10,8921,1,8 --Stonescale Oil (x10)
+    .collect 22338,25,8921,1,8 --Volcanic Ash (x25)
 step
     #completewith next
     .subzone 976 >>Travel to Gadgetzan in |cRXP_WARN_Tanaris|r
@@ -463,7 +463,7 @@ step
     .goto Winterspring,58.87,78.39
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Vi'el::16015|r
     >>|cRXP_LOOT_Buy a Fel Elemental Rod|r from him. |cRXP_WARN_It costs 40 gold|r
-    .collect 21939,1,8928,1 --Fel Elemental Rod (x1)
+    .collect 21939,1,8928,1,8 --Fel Elemental Rod (x1)
     .target Vi'el::16015
 step
     #completewith next
@@ -521,7 +521,7 @@ step
     .goto Winterspring,58.87,78.39
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Vi'el::16015|r
     >>|cRXP_LOOT_Buy a Fel Elemental Rod|r from him if you have not yet. |cRXP_WARN_It costs 40 gold|r
-    .collect 21939,1,8928,1 --Fel Elemental Rod (x1)
+    .collect 21939,1,8928,1,8 --Fel Elemental Rod (x1)
     .target Vi'el::16015
 step
     #optional
@@ -572,7 +572,7 @@ step
     .goto Ironforge,43.44,52.17 << Alliance
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Mokvar|r << Horde
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Deliana|r << Alliance
-    >>|cRXP_WARN_Bring your Tier 0 belt and gloves|r
+    >>|cRXP_WARN_Bring your Tier 0 belt and gloves (in your bags, not the bank)|r
     .turnin 84171 >>Turn in Just Compensation << Horde Druid
     .turnin 84172 >>Turn in Just Compensation << Horde Hunter
     .turnin 84173 >>Turn in Just Compensation << Horde Mage
@@ -665,25 +665,25 @@ step
     >>Obtain the |cRXP_LOOT_Boots of Elements|r: Highlord Omokk or Urok Doomhowl in Lower Blackrock Spire << Shaman
     >>Obtain the |cRXP_LOOT_Dreadmist Sandals|r: Baroness Anastari in Stratholme << Warlock
     >>Obtain the |cRXP_LOOT_Boots of Valor|r: Kirtonos the Herald in Scholomance << Warrior
-    >>|cRXP_WARN_You can also buy it from the Auction House|r
-    .collect 16715,1,84187,1 << Horde Druid
-    .collect 16675,1,84188,1 << Horde Hunter
-    .collect 16682,1,84189,1 << Horde Mage
-    .collect 16725,1,97413,1 << Horde Paladin
-    .collect 16691,1,84190,1 << Horde Priest
-    .collect 16711,1,84191,1 << Horde Rogue
-    .collect 16670,1,84192,1 << Horde Shaman
-    .collect 16704,1,84193,1 << Horde Warlock
-    .collect 16734,1,84194,1 << Horde Warrior
-    .collect 16715,1,84179,1 << Alliance Druid
-    .collect 16675,1,84180,1 << Alliance Hunter
-    .collect 16682,1,84181,1 << Alliance Mage
-    .collect 16725,1,84182,1 << Alliance Paladin
-    .collect 16691,1,84183,1 << Alliance Priest
-    .collect 16711,1,84184,1 << Alliance Rogue
-    .collect 16670,1,97449,1 << Alliance Shaman
-    .collect 16704,1,84185,1 << Alliance Warlock
-    .collect 16734,1,84186,1 << Alliance Warrior
+    >>|cRXP_WARN_You can also buy it on the Auction House. Own it already? Tick the box below, or open your bank first|r
+    .collect 16715,1,84187,1,8 << Horde Druid
+    .collect 16675,1,84188,1,8 << Horde Hunter
+    .collect 16682,1,84189,1,8 << Horde Mage
+    .collect 16725,1,97413,1,8 << Horde Paladin
+    .collect 16691,1,84190,1,8 << Horde Priest
+    .collect 16711,1,84191,1,8 << Horde Rogue
+    .collect 16670,1,84192,1,8 << Horde Shaman
+    .collect 16704,1,84193,1,8 << Horde Warlock
+    .collect 16734,1,84194,1,8 << Horde Warrior
+    .collect 16715,1,84179,1,8 << Alliance Druid
+    .collect 16675,1,84180,1,8 << Alliance Hunter
+    .collect 16682,1,84181,1,8 << Alliance Mage
+    .collect 16725,1,84182,1,8 << Alliance Paladin
+    .collect 16691,1,84183,1,8 << Alliance Priest
+    .collect 16711,1,84184,1,8 << Alliance Rogue
+    .collect 16670,1,97449,1,8 << Alliance Shaman
+    .collect 16704,1,84185,1,8 << Alliance Warlock
+    .collect 16734,1,84186,1,8 << Alliance Warrior
 step
     >>Obtain the |cRXP_LOOT_Wildheart Kilt|r: Baron Rivendare in Stratholme (undead side) << Druid
     >>Obtain the |cRXP_LOOT_Beaststalker's Pants|r: Baron Rivendare in Stratholme (undead side) << Hunter
@@ -694,25 +694,25 @@ step
     >>Obtain the |cRXP_LOOT_Kilt of Elements|r: Baron Rivendare in Stratholme (undead side) << Shaman
     >>Obtain the |cRXP_LOOT_Dreadmist Leggings|r: Baron Rivendare in Stratholme (undead side) << Warlock
     >>Obtain the |cRXP_LOOT_Legplates of Valor|r: Baron Rivendare in Stratholme (undead side) << Warrior
-    >>|cRXP_WARN_You can also buy it from the Auction House|r
-    .collect 16719,1,84187,2 << Horde Druid
-    .collect 16678,1,84188,2 << Horde Hunter
-    .collect 16687,1,84189,2 << Horde Mage
-    .collect 16728,1,97413,2 << Horde Paladin
-    .collect 16694,1,84190,2 << Horde Priest
-    .collect 16709,1,84191,2 << Horde Rogue
-    .collect 16668,1,84192,2 << Horde Shaman
-    .collect 16699,1,84193,2 << Horde Warlock
-    .collect 16732,1,84194,2 << Horde Warrior
-    .collect 16719,1,84179,2 << Alliance Druid
-    .collect 16678,1,84180,2 << Alliance Hunter
-    .collect 16687,1,84181,2 << Alliance Mage
-    .collect 16728,1,84182,2 << Alliance Paladin
-    .collect 16694,1,84183,2 << Alliance Priest
-    .collect 16709,1,84184,2 << Alliance Rogue
-    .collect 16668,1,97449,2 << Alliance Shaman
-    .collect 16699,1,84185,2 << Alliance Warlock
-    .collect 16732,1,84186,2 << Alliance Warrior
+    >>|cRXP_WARN_You can also buy it on the Auction House. Own it already? Tick the box below, or open your bank first|r
+    .collect 16719,1,84187,2,8 << Horde Druid
+    .collect 16678,1,84188,2,8 << Horde Hunter
+    .collect 16687,1,84189,2,8 << Horde Mage
+    .collect 16728,1,97413,2,8 << Horde Paladin
+    .collect 16694,1,84190,2,8 << Horde Priest
+    .collect 16709,1,84191,2,8 << Horde Rogue
+    .collect 16668,1,84192,2,8 << Horde Shaman
+    .collect 16699,1,84193,2,8 << Horde Warlock
+    .collect 16732,1,84194,2,8 << Horde Warrior
+    .collect 16719,1,84179,2,8 << Alliance Druid
+    .collect 16678,1,84180,2,8 << Alliance Hunter
+    .collect 16687,1,84181,2,8 << Alliance Mage
+    .collect 16728,1,84182,2,8 << Alliance Paladin
+    .collect 16694,1,84183,2,8 << Alliance Priest
+    .collect 16709,1,84184,2,8 << Alliance Rogue
+    .collect 16668,1,97449,2,8 << Alliance Shaman
+    .collect 16699,1,84185,2,8 << Alliance Warlock
+    .collect 16732,1,84186,2,8 << Alliance Warrior
 step
     >>Obtain the |cRXP_LOOT_Wildheart Spaulders|r: Gizrul the Slavener in Lower Blackrock Spire << Druid
     >>Obtain the |cRXP_LOOT_Beaststalker's Mantle|r: Overlord Wyrmthalak in Lower Blackrock Spire << Hunter
@@ -723,36 +723,36 @@ step
     >>Obtain the |cRXP_LOOT_Pauldrons of Elements|r: Gyth in Upper Blackrock Spire << Shaman
     >>Obtain the |cRXP_LOOT_Dreadmist Mantle|r: Jandice Barov in Scholomance << Warlock
     >>Obtain the |cRXP_LOOT_Spaulders of Valor|r: Warchief Rend Blackhand in Upper Blackrock Spire << Warrior
-    >>|cRXP_WARN_You can also buy it from the Auction House|r
-    .collect 16718,1,84187,4 << Horde Druid
-    .collect 16679,1,84188,4 << Horde Hunter
-    .collect 16689,1,84189,4 << Horde Mage
-    .collect 16729,1,97413,4 << Horde Paladin
-    .collect 16695,1,84190,4 << Horde Priest
-    .collect 16708,1,84191,4 << Horde Rogue
-    .collect 16669,1,84192,4 << Horde Shaman
-    .collect 16701,1,84193,4 << Horde Warlock
-    .collect 16733,1,84194,4 << Horde Warrior
-    .collect 16718,1,84179,4 << Alliance Druid
-    .collect 16679,1,84180,4 << Alliance Hunter
-    .collect 16689,1,84181,4 << Alliance Mage
-    .collect 16729,1,84182,4 << Alliance Paladin
-    .collect 16695,1,84183,4 << Alliance Priest
-    .collect 16708,1,84184,4 << Alliance Rogue
-    .collect 16669,1,97449,4 << Alliance Shaman
-    .collect 16701,1,84185,4 << Alliance Warlock
-    .collect 16733,1,84186,4 << Alliance Warrior
+    >>|cRXP_WARN_You can also buy it on the Auction House. Own it already? Tick the box below, or open your bank first|r
+    .collect 16718,1,84187,4,8 << Horde Druid
+    .collect 16679,1,84188,4,8 << Horde Hunter
+    .collect 16689,1,84189,4,8 << Horde Mage
+    .collect 16729,1,97413,4,8 << Horde Paladin
+    .collect 16695,1,84190,4,8 << Horde Priest
+    .collect 16708,1,84191,4,8 << Horde Rogue
+    .collect 16669,1,84192,4,8 << Horde Shaman
+    .collect 16701,1,84193,4,8 << Horde Warlock
+    .collect 16733,1,84194,4,8 << Horde Warrior
+    .collect 16718,1,84179,4,8 << Alliance Druid
+    .collect 16679,1,84180,4,8 << Alliance Hunter
+    .collect 16689,1,84181,4,8 << Alliance Mage
+    .collect 16729,1,84182,4,8 << Alliance Paladin
+    .collect 16695,1,84183,4,8 << Alliance Priest
+    .collect 16708,1,84184,4,8 << Alliance Rogue
+    .collect 16669,1,97449,4,8 << Alliance Shaman
+    .collect 16701,1,84185,4,8 << Alliance Warlock
+    .collect 16733,1,84186,4,8 << Alliance Warrior
 step
     >>|cRXP_WARN_Collect these for Anthion. Buy them on the Auction House if you can:|r
     >>|T133233:0|t[|cRXP_LOOT_Dark Iron Bar|r] x3 |cRXP_WARN_(miners)|r, |T132895:0|t[|cRXP_LOOT_Mooncloth|r] x3 |cRXP_WARN_(tailors)|r
     >>|T134418:0|t[|cRXP_LOOT_Enchanted Leather|r] x20 |cRXP_WARN_(enchanters)|r, |T134355:0|t[|cRXP_LOOT_Cured Rugged Hide|r] x4 |cRXP_WARN_(leatherworkers)|r
     >>|cRXP_WARN_And for Falrin later:|r |T136192:0|t[|cRXP_LOOT_Dark Rune|r] x4 |cRXP_WARN_(Scholomance)|r, |T132873:0|t[|cRXP_LOOT_Large Brilliant Shard|r] x8 |cRXP_WARN_(enchanters)|r
-    .collect 11371,3,8947,1 --Dark Iron Bar (x3)
-    .collect 12810,20,8947,1 --Enchanted Leather (x20)
-    .collect 14342,3,8947,1 --Mooncloth (x3)
-    .collect 15407,4,8947,1 --Cured Rugged Hide (x4)
-    .collect 20520,4,8950,1 --Dark Rune (x4)
-    .collect 14344,8,8950,1 --Large Brilliant Shard (x8)
+    .collect 11371,3,8947,1,8 --Dark Iron Bar (x3)
+    .collect 12810,20,8947,1,8 --Enchanted Leather (x20)
+    .collect 14342,3,8947,1,8 --Mooncloth (x3)
+    .collect 15407,4,8947,1,8 --Cured Rugged Hide (x4)
+    .collect 20520,4,8950,1,8 --Dark Rune (x4)
+    .collect 14344,8,8950,1,8 --Large Brilliant Shard (x8)
 step
     #completewith next
     .zone Orgrimmar >>Travel to |cRXP_WARN_Orgrimmar|r << Horde
@@ -808,10 +808,10 @@ step
     >>|cRXP_WARN_Collect these for Anthion. Buy them on the Auction House if you can:|r
     >>|T133233:0|t[|cRXP_LOOT_Dark Iron Bar|r] x3 |cRXP_WARN_(miners)|r, |T132895:0|t[|cRXP_LOOT_Mooncloth|r] x3 |cRXP_WARN_(tailors)|r
     >>|T134418:0|t[|cRXP_LOOT_Enchanted Leather|r] x20 |cRXP_WARN_(enchanters)|r, |T134355:0|t[|cRXP_LOOT_Cured Rugged Hide|r] x4 |cRXP_WARN_(leatherworkers)|r
-    .collect 11371,3,8947,1 --Dark Iron Bar (x3)
-    .collect 12810,20,8947,1 --Enchanted Leather (x20)
-    .collect 14342,3,8947,1 --Mooncloth (x3)
-    .collect 15407,4,8947,1 --Cured Rugged Hide (x4)
+    .collect 11371,3,8947,1,8 --Dark Iron Bar (x3)
+    .collect 12810,20,8947,1,8 --Enchanted Leather (x20)
+    .collect 14342,3,8947,1,8 --Mooncloth (x3)
+    .collect 15407,4,8947,1,8 --Cured Rugged Hide (x4)
 step
     .goto Eastern Kingdoms,55.06,17.47
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Anthion Harmon::16016|r outside Stratholme
@@ -888,8 +888,8 @@ step
     .mob Eldreth Wraith
 step
     >>|cRXP_WARN_Bring|r |T136192:0|t[Dark Runes] x4 |cRXP_WARN_and|r |T132873:0|t[Large Brilliant Shards] x8 |cRXP_WARN_to Falrin|r
-    .collect 14344,8,8950,1 --Large Brilliant Shard (x8)
-    .collect 20520,4,8950,1 --Dark Rune (x4)
+    .collect 14344,8,8950,1,8 --Large Brilliant Shard (x8)
+    .collect 20520,4,8950,1,8 --Dark Rune (x4)
 step
     #completewith FalrinB
     .goto Kalimdor,43.39,66.52,20 >>Enter the |cRXP_WARN_northern entrance of Dire Maul|r
@@ -957,7 +957,7 @@ step
     .goto Ironforge,43.44,52.17 << Alliance
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Mokvar|r << Horde
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Deliana|r << Alliance
-    >>|cRXP_WARN_Bring your Tier 0 boots, legs and shoulders|r
+    >>|cRXP_WARN_Bring your Tier 0 boots, legs and shoulders (in your bags, not the bank)|r
     .turnin 84187 >>Turn in Anthion's Parting Words << Horde Druid
     .turnin 84188 >>Turn in Anthion's Parting Words << Horde Hunter
     .turnin 84189 >>Turn in Anthion's Parting Words << Horde Mage
@@ -1049,25 +1049,25 @@ step
     >>Obtain the |cRXP_LOOT_Coif of Elements|r: Darkmaster Gandling in Scholomance << Shaman
     >>Obtain the |cRXP_LOOT_Dreadmist Mask|r: Darkmaster Gandling in Scholomance << Warlock
     >>Obtain the |cRXP_LOOT_Helm of Valor|r: Darkmaster Gandling in Scholomance << Warrior
-    >>|cRXP_WARN_You can also buy it from the Auction House|r
-    .collect 16720,1,84203,1 << Horde Druid
-    .collect 16677,1,84204,1 << Horde Hunter
-    .collect 16686,1,84205,1 << Horde Mage
-    .collect 16727,1,97414,1 << Horde Paladin
-    .collect 16693,1,84206,1 << Horde Priest
-    .collect 16707,1,84207,1 << Horde Rogue
-    .collect 16667,1,84208,1 << Horde Shaman
-    .collect 16698,1,84209,1 << Horde Warlock
-    .collect 16731,1,84210,1 << Horde Warrior
-    .collect 16720,1,84195,1 << Alliance Druid
-    .collect 16677,1,84196,1 << Alliance Hunter
-    .collect 16686,1,84197,1 << Alliance Mage
-    .collect 16727,1,84198,1 << Alliance Paladin
-    .collect 16693,1,84199,1 << Alliance Priest
-    .collect 16707,1,84200,1 << Alliance Rogue
-    .collect 16667,1,97450,1 << Alliance Shaman
-    .collect 16698,1,84201,1 << Alliance Warlock
-    .collect 16731,1,84202,1 << Alliance Warrior
+    >>|cRXP_WARN_You can also buy it on the Auction House. Own it already? Tick the box below, or open your bank first|r
+    .collect 16720,1,84203,1,8 << Horde Druid
+    .collect 16677,1,84204,1,8 << Horde Hunter
+    .collect 16686,1,84205,1,8 << Horde Mage
+    .collect 16727,1,97414,1,8 << Horde Paladin
+    .collect 16693,1,84206,1,8 << Horde Priest
+    .collect 16707,1,84207,1,8 << Horde Rogue
+    .collect 16667,1,84208,1,8 << Horde Shaman
+    .collect 16698,1,84209,1,8 << Horde Warlock
+    .collect 16731,1,84210,1,8 << Horde Warrior
+    .collect 16720,1,84195,1,8 << Alliance Druid
+    .collect 16677,1,84196,1,8 << Alliance Hunter
+    .collect 16686,1,84197,1,8 << Alliance Mage
+    .collect 16727,1,84198,1,8 << Alliance Paladin
+    .collect 16693,1,84199,1,8 << Alliance Priest
+    .collect 16707,1,84200,1,8 << Alliance Rogue
+    .collect 16667,1,97450,1,8 << Alliance Shaman
+    .collect 16698,1,84201,1,8 << Alliance Warlock
+    .collect 16731,1,84202,1,8 << Alliance Warrior
 step
     >>Obtain the |cRXP_LOOT_Wildheart Vest|r: General Drakkisath in Upper Blackrock Spire << Druid
     >>Obtain the |cRXP_LOOT_Beaststalker's Tunic|r: General Drakkisath in Upper Blackrock Spire << Hunter
@@ -1078,25 +1078,25 @@ step
     >>Obtain the |cRXP_LOOT_Vest of Elements|r: General Drakkisath in Upper Blackrock Spire << Shaman
     >>Obtain the |cRXP_LOOT_Dreadmist Robe|r: General Drakkisath in Upper Blackrock Spire << Warlock
     >>Obtain the |cRXP_LOOT_Breastplate of Valor|r: General Drakkisath in Upper Blackrock Spire << Warrior
-    >>|cRXP_WARN_You can also buy it from the Auction House|r
-    .collect 16706,1,84203,2 << Horde Druid
-    .collect 16674,1,84204,2 << Horde Hunter
-    .collect 16688,1,84205,2 << Horde Mage
-    .collect 16726,1,97414,2 << Horde Paladin
-    .collect 16690,1,84206,2 << Horde Priest
-    .collect 16721,1,84207,2 << Horde Rogue
-    .collect 16666,1,84208,2 << Horde Shaman
-    .collect 16700,1,84209,2 << Horde Warlock
-    .collect 16730,1,84210,2 << Horde Warrior
-    .collect 16706,1,84195,2 << Alliance Druid
-    .collect 16674,1,84196,2 << Alliance Hunter
-    .collect 16688,1,84197,2 << Alliance Mage
-    .collect 16726,1,84198,2 << Alliance Paladin
-    .collect 16690,1,84199,2 << Alliance Priest
-    .collect 16721,1,84200,2 << Alliance Rogue
-    .collect 16666,1,97450,2 << Alliance Shaman
-    .collect 16700,1,84201,2 << Alliance Warlock
-    .collect 16730,1,84202,2 << Alliance Warrior
+    >>|cRXP_WARN_You can also buy it on the Auction House. Own it already? Tick the box below, or open your bank first|r
+    .collect 16706,1,84203,2,8 << Horde Druid
+    .collect 16674,1,84204,2,8 << Horde Hunter
+    .collect 16688,1,84205,2,8 << Horde Mage
+    .collect 16726,1,97414,2,8 << Horde Paladin
+    .collect 16690,1,84206,2,8 << Horde Priest
+    .collect 16721,1,84207,2,8 << Horde Rogue
+    .collect 16666,1,84208,2,8 << Horde Shaman
+    .collect 16700,1,84209,2,8 << Horde Warlock
+    .collect 16730,1,84210,2,8 << Horde Warrior
+    .collect 16706,1,84195,2,8 << Alliance Druid
+    .collect 16674,1,84196,2,8 << Alliance Hunter
+    .collect 16688,1,84197,2,8 << Alliance Mage
+    .collect 16726,1,84198,2,8 << Alliance Paladin
+    .collect 16690,1,84199,2,8 << Alliance Priest
+    .collect 16721,1,84200,2,8 << Alliance Rogue
+    .collect 16666,1,97450,2,8 << Alliance Shaman
+    .collect 16700,1,84201,2,8 << Alliance Warlock
+    .collect 16730,1,84202,2,8 << Alliance Warrior
 step
     +|cRXP_WARN_Tier 0.5, part 4 of 4: helm, chest and Lord Valthalak|r
     *This is the long part. It has five dungeon bosses, an elite you summon, and four rare drops: plan a few evenings
@@ -1120,7 +1120,7 @@ step
 step
     >>|cRXP_WARN_Collect a|r |T134821:0|t[|cRXP_LOOT_Flask of Supreme Power|r] |cRXP_WARN_for later. Buy it on the Auction House if you can|r
     >>|cRXP_WARN_Crafting it needs 30 Dreamfoil, 10 Mountain Silversage, a Black Lotus and a Crystal Vial|r
-    .collect 13512,1,8994,1 --Flask of Supreme Power (x1)
+    .collect 13512,1,8994,1,8 --Flask of Supreme Power (x1)
 step
     .reputation 529,honored >>Reach |cRXP_WARN_Honored|r with the Argent Dawn
     >>The Hallowed Brazier will not be sold to you before that
@@ -1132,7 +1132,7 @@ step
     .goto Eastern Kingdoms,60.64,22.23
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Quartermaster Miranda Breechlock::11536|r
     >>|cRXP_LOOT_Buy a Hallowed Brazier|r from her. |cRXP_WARN_It costs about 120 gold at Honored|r
-    .collect 22014,1,8961,1 --Hallowed Brazier (x1)
+    .collect 22014,1,8961,1,8 --Hallowed Brazier (x1)
     .target Quartermaster Miranda Breechlock::11536
 step
     #completewith next
@@ -1154,7 +1154,7 @@ step
 step
     >>Kill |cRXP_ENEMY_Pyroguard Emberseer|r. Loot him for the |cRXP_LOOT_Ember of Emberseer|r
     >>|cRXP_WARN_He is the first boss of Upper Blackrock Spire|r
-    .collect 21988,1,8961,1 --Ember of Emberseer (x1)
+    .collect 21988,1,8961,1,8 --Ember of Emberseer (x1)
     .mob Pyroguard Emberseer
 step
     #completewith next
@@ -1163,7 +1163,7 @@ step
     >>|cRXP_WARN_Make sure you have a group ready|r
 step
     >>Kill |cRXP_ENEMY_Lord Incendius|r. Loot him for the |cRXP_LOOT_Incendicite of Incendius|r
-    .collect 21987,1,8961,1 --Incendicite of Incendius (x1)
+    .collect 21987,1,8961,1,8 --Incendicite of Incendius (x1)
     .mob Lord Incendius
 step
     #completewith AsharellKill
@@ -1174,7 +1174,7 @@ step
     >>Find the |cRXP_PICK_Forgotten Brazier|r in the |cRXP_WARN_cave in the south-east of Burning Steppes|r and light it to summon |cRXP_ENEMY_Executor Asharell|r
     >>|cRXP_WARN_He is a level 62 elite. The Ash of Asharell is loot for the whole group, so bring a group|r
     >>Kill him and loot the |cRXP_LOOT_Ash of Asharell|r
-    .collect 279415,1,8961,1 --Ash of Asharell (x1)
+    .collect 279415,1,8961,1,8 --Ash of Asharell (x1)
     .mob Executor Asharell
     .macro Way to the Forgotten Brazier >>/way Burning Steppes 73.2 67.6 Forgotten Brazier
     *|cRXP_WARN_Not confirmed in game:|r the spot comes from Forever's spawn data for Executor Asharell. Ask the group if you cannot find it
@@ -1494,7 +1494,7 @@ step
     >>Kill |cRXP_ENEMY_Mor Grayhoof|r. Loot him for the |cRXP_LOOT_Right Piece of Lord Valthalak's Amulet|r
     .use 22049 >>|cRXP_WARN_Use the|r |T133881:0|t[Brazier of Beckoning] |cRXP_WARN_in|r |cRXP_ENEMY_War Master Voone's|r |cRXP_WARN_room to summon|r |cRXP_ENEMY_Mor Grayhoof|r
     .complete 8989,1 --Mor Grayhoof slain (x1)
-    .collect 22046,1,8989,1 --Right Piece of Lord Valthalak's Amulet (x1)
+    .collect 22046,1,8989,1,8 --Right Piece of Lord Valthalak's Amulet (x1)
     .mob Mor Grayhoof
     .isOnQuest 8989
 step
@@ -1518,7 +1518,7 @@ step
     >>Kill |cRXP_ENEMY_Isalien|r. Loot her for the |cRXP_LOOT_Right Piece of Lord Valthalak's Amulet|r
     .use 22050 >>|cRXP_WARN_Use the|r |T133881:0|t[Brazier of Beckoning] |cRXP_WARN_in|r |cRXP_ENEMY_Alzzin the Wildshaper's|r |cRXP_WARN_room to summon|r |cRXP_ENEMY_Isalien|r
     .complete 8990,1 --Isalien slain (x1)
-    .collect 22046,1,8990,1 --Right Piece of Lord Valthalak's Amulet (x1)
+    .collect 22046,1,8990,1,8 --Right Piece of Lord Valthalak's Amulet (x1)
     .mob Isalien
     .isOnQuest 8990
 step
@@ -1544,7 +1544,7 @@ step
     .use 22051 >>|cRXP_WARN_Use the|r |T133881:0|t[Brazier of Beckoning] |cRXP_WARN_in|r |cRXP_ENEMY_Balnazzar's|r |cRXP_WARN_room to summon|r |cRXP_ENEMY_Jarien|r |cRXP_WARN_and|r |cRXP_ENEMY_Sothos|r
     .complete 8991,1 --Jarien slain (x1)
     .complete 8991,2 --Sothos slain (x1)
-    .collect 22046,1,8991,1 --Right Piece of Lord Valthalak's Amulet (x1)
+    .collect 22046,1,8991,1,8 --Right Piece of Lord Valthalak's Amulet (x1)
     .mob Balnazzar
     .mob Jarien
     .mob Sothos
@@ -1571,7 +1571,7 @@ step
     >>Kill |cRXP_ENEMY_Kormok|r. Loot him for the |cRXP_LOOT_Right Piece of Lord Valthalak's Amulet|r
     .use 22052 >>|cRXP_WARN_Use the|r |T133881:0|t[Brazier of Beckoning] |cRXP_WARN_in|r |cRXP_ENEMY_Ras Frostwhisper's|r |cRXP_WARN_room to summon|r |cRXP_ENEMY_Kormok|r
     .complete 8992,1 --Kormok slain (x1)
-    .collect 22046,1,8992,1 --Right Piece of Lord Valthalak's Amulet (x1)
+    .collect 22046,1,8992,1,8 --Right Piece of Lord Valthalak's Amulet (x1)
     .mob Kormok
     .isOnQuest 8992
 step
@@ -1603,10 +1603,10 @@ step
 step
     >>Kill the |cRXP_ENEMY_orcs|r in Blackrock Spire. Loot them for |cRXP_LOOT_Blackrock Bracers|r
     >>|cRXP_WARN_Scarshield, Firebrand, Smolderthorn and Bloodaxe orcs all drop them: they are common|r
-    .collect 22138,40,8994,1 --Blackrock Bracer (x40)
+    .collect 22138,40,8994,1,8 --Blackrock Bracer (x40)
 step
     >>|cRXP_WARN_Have your|r |T134821:0|t[|cRXP_LOOT_Flask of Supreme Power|r] |cRXP_WARN_ready|r
-    .collect 13512,1,8994,1 --Flask of Supreme Power (x1)
+    .collect 13512,1,8994,1,8 --Flask of Supreme Power (x1)
 step
     #completewith next
     .subzone 254 >>Travel to |cRXP_WARN_Blackrock Mountain|r
@@ -1683,7 +1683,7 @@ step
     .goto Ironforge,43.44,52.17 << Alliance
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Mokvar|r << Horde
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Deliana|r << Alliance
-    >>|cRXP_WARN_Bring your Tier 0 helm and chest|r
+    >>|cRXP_WARN_Bring your Tier 0 helm and chest (in your bags, not the bank)|r
     .turnin 84203 >>Turn in Saving the Best for Last << Horde Druid
     .turnin 84204 >>Turn in Saving the Best for Last << Horde Hunter
     .turnin 84205 >>Turn in Saving the Best for Last << Horde Mage
