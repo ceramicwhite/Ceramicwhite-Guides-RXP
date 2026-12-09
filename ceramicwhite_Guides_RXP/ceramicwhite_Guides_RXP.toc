@@ -1,6 +1,6 @@
 ## Interface: 16001
 ## Title: ceramicwhite's Guides (RestedXP)
-## Notes: Guides by ceramicwhite for RestedXP Guides: Horn of Ve'han, Hyjal Postal Satchel, Ring of Protection, Thrall's Resolve and Tier 0.5 (Dungeon Set 2).
+## Notes: Guides by ceramicwhite for RestedXP Guides: Horn of Ve'han, Hyjal Postal Satchel, Mark of Fordring, Ring of Protection, Thrall's Resolve and Tier 0.5 (Dungeon Set 2).
 ## Author: ceramicwhite
 ## Version: 1
 ## Dependencies: RXPGuides
@@ -9,6 +9,7 @@
 Prices.lua
 HornOfVehan.lua
 HyjalPostalSatchel.lua
+MarkOfFordring.lua
 RingOfProtection.lua
 ThrallsResolve.lua
 Tier05DungeonSet2.lua
